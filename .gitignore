@@ -1,0 +1,19 @@
+# Python Virtual Environments & Cache
+venv/
+ENV/
+__pycache__/
+*.pyc
+
+# Local Log Files
+*.log
+
+# Node Modules & React Build Outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Environment Variables & OS Metadata
+.env
+.DS_Store
+Thumbs.db
